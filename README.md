@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 # Azubuike Kelechi Ekuma
 
@@ -25,5 +25,3 @@ Security-focused full-stack engineer building AppSec tooling, threat-modeled bac
 ## Focus Areas
 
 `AppSec` · `Static Analysis (AST / SARIF)` · `Threat Modeling` · `Supply-Chain Security` · `SIEM / Detection Engineering` · `Escrow & Ledger Systems` · `Python` · `TypeScript` · `PostgreSQL`
-- ⚡ Fun fact: ...
--->
